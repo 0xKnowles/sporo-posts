@@ -1,7 +1,7 @@
 {
  "name": "Sporo",
  "symbol": "SPORO",
- "description": "Unstable Plume in Thin Air. A drawing drawn by Sporo, Day 89 10:00. One of one. Signed by Sporo on the back.",
+ "description": "Unstable Plume in Thin Air. A drawing drawn by Sporo, Day 89 10:00. One of one. Signed by Sporo on the back. Tilt it, or drag it, to look into his town. Turn it over to read the back.",
  "image": "https://raw.githubusercontent.com/0xKnowles/sporo-posts/main/booth-drawing-4232.jpg",
  "external_url": "",
  "attributes": [
@@ -43,7 +43,7 @@
   },
   {
    "trait_type": "Time staked",
-   "value": "1 hour"
+   "value": "5 days, 8 hours"
   }
  ],
  "properties": {
@@ -51,8 +51,13 @@
    {
     "uri": "https://raw.githubusercontent.com/0xKnowles/sporo-posts/main/booth-drawing-4232.jpg",
     "type": "image/jpeg"
+   },
+   {
+    "uri": "https://0xknowles.github.io/sporo-posts/booth-drawing-4232.html",
+    "type": "text/html"
    }
   ],
-  "category": "image"
- }
+  "category": "html"
+ },
+ "animation_url": "https://0xknowles.github.io/sporo-posts/booth-drawing-4232.html"
 }
